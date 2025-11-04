@@ -1,0 +1,70 @@
+h1 {
+    color: red;
+}
+.paragraph {
+    color: rgb(0, 0, 0);
+}
+
+.ColorBox {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2rem;
+    gap: 1rem;
+}
+
+.ColorBox a {
+    text-decoration: none;
+    color: white;
+    padding: 0.5rem;
+}
+
+#ColorChange {
+    height: 20rem;
+    background-color:  black;
+    border-radius: 1rem;
+}
+
+
+#FirstColor {
+    background-color: red;
+    border: 1px solid red;
+    border-radius: 1rem;
+}
+
+#FirstColor:hover {
+background-color: rgb(160, 5, 5);
+border: 1px solid rgb(160, 5, 5);
+transition: 0.5s;
+}
+
+#SecondColor {
+    background-color: green;
+    border: 1px solid green;
+    border-radius: 1rem;
+}
+
+#SecondColor:hover {
+background-color: rgb(2, 80, 2);
+border: 1px solid rgb(2, 80, 2);
+transition: 0.5s;
+}
+
+#InitialColor {
+    background-color: black;
+    border: 1px solid black;
+    border-radius: 1rem;
+}
+
+#InitialColor:hover {
+background-color: gray;
+border: 1px solid gray;
+transition: 0.5s;
+}
+
+.backgroungFirstColor {
+    background-color: red !important;
+}
+
+.backgroungSecondColor {
+    background-color: green !important;
+}
